@@ -112,7 +112,7 @@ export default function LionsGate() {
             />
             <WhatsAppButton
               label="Withdrawl"
-              href="https://wa.me/917291080280?text=Hello%20Leo777%2C%20I%20want%20to%20withdraw"
+              href="https://wa.me/918796252049?text=Hello%20Leo777%2C%20I%20want%20to%20withdraw"
               onClick={haptic}
               className="flex-1 justify-center !px-4 !py-3 !text-xs"
             />
