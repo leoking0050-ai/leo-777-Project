@@ -61,7 +61,7 @@ export default function SovereignFooter() {
             {/* Demo accounts */}
             <div className="grid grid-cols-2 gap-3">
               <a
-                href="https://betbhai9.tax"
+                href="https://betbhai9.ink"
                 target="_blank"
                 rel="noopener noreferrer"
                 data-cursor="hover"
@@ -79,7 +79,7 @@ export default function SovereignFooter() {
                 Demo Account 2
               </a>
               <a
-                href="https://my99exch.ink"
+                href="https://my99exch.cloud"
                 target="_blank"
                 rel="noopener noreferrer"
                 data-cursor="hover"
