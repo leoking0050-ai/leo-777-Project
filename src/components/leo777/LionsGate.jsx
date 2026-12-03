@@ -106,7 +106,7 @@ export default function LionsGate() {
           <div className="flex items-stretch gap-3">
             <WhatsAppButton
               label="Deposit"
-              href="https://wa.me/919358827569?text=Hello%20Leo777%2C%20I%20want%20to%20deposit"
+              href="https://wa.me/918929068257?text=Hello%20Leo777%2C%20I%20want%20to%20deposit"
               onClick={haptic}
               className="flex-1 justify-center !px-4 !py-3 !text-xs"
             />
